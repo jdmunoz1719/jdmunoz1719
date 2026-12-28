@@ -21,6 +21,7 @@
 Líder técnico y desarrollador Full Stack en **Medellín, Colombia**, con más de 6 años construyendo software de alto impacto. He liderado equipos, definido estándares de calidad y tomado decisiones de arquitectura en plataformas SaaS, apps móviles y sistemas empresariales.
 
 - 🧑‍🏫 Actualmente: **Team Leader Developer en [Riwi](https://riwi.io)**
+- 💡 Proyecto propio: **Heftech**, un SaaS para emprendedores que creé y desarrollo de punta a punta
 - 🏗️ Antes: Líder Técnico en **Ofima** (Desarrollo en Angular, Flutter, CI/CD en Azure DevOps, Mongo, Postgres, .NET) y Frontend Advanced en **Pirani** (SaaS de gestión de riesgos, design system propio)
 - 🤖 Uso IA (Claude Code, Codex, Copilot, Kimi) a diario para acelerar documentación, código y análisis de errores
 - 🌎 Español nativo · Inglés B1
@@ -53,6 +54,7 @@ Líder técnico y desarrollador Full Stack en **Medellín, Colombia**, con más 
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| **Heftech** | SaaS por suscripción para emprendedores con uno o varios negocios (proyecto propio, en producción) | React · NestJS · PostgreSQL |
 | [**Domonow**](https://app.domonow.com) | Plataforma de gestión para conjuntos residenciales | Angular · Flutter · .NET |
 | [**Pirani**](https://appweb.pirani.co) | SaaS enterprise de gestión de riesgos | Angular · AWS |
 | [**GCRisk**](https://www.gcrisk.co) | Plataforma de gestión de riesgos corporativos | Angular · Node.js · Laravel |
